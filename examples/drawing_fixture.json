@@ -1,0 +1,51 @@
+{
+  "document_id": "SYN-A101",
+  "organization": "Juniper Works (fictional)",
+  "pages": [
+    {
+      "page": 1,
+      "text": "PROJECT: Juniper Community Hall | SHEET A101 | SCALE 1:100 | DOORS D1 x4, D2 x2",
+      "regions": [
+        {
+          "bbox": [
+            10,
+            10,
+            80,
+            20
+          ],
+          "text": "PROJECT: Juniper Community Hall"
+        },
+        {
+          "bbox": [
+            10,
+            30,
+            80,
+            40
+          ],
+          "text": "DOORS D1 x4, D2 x2"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "ROOM SCHEDULE: Meeting 3; Storage 1",
+      "regions": [
+        {
+          "bbox": [
+            12,
+            15,
+            88,
+            35
+          ],
+          "text": "ROOM SCHEDULE: Meeting 3; Storage 1"
+        }
+      ]
+    }
+  ],
+  "ground_truth": {
+    "project_name": "Juniper Community Hall",
+    "sheet_number": "A101",
+    "door_count": 7,
+    "room_count": 4
+  }
+}
